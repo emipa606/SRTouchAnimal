@@ -11,8 +11,8 @@
         <visible>false</visible>
       </li>
       <li>
-        <label>抚摸动物戒断</label>
-        <description>求求你让我摸一下吧!</description>
+        <label>Animal Petting Restriction</label>
+        <description>Please, let me pet it!</description>
         <baseMoodEffect>-30</baseMoodEffect>
       </li>
     </stages>

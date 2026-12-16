@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 抚摸动物戒断 -->
-  <SrThoughtHediffAddictionTouchAnimal.stages.1.label>抚摸动物戒断</SrThoughtHediffAddictionTouchAnimal.stages.1.label>
-  <!-- EN: 求求你让我摸一下吧! -->
-  <SrThoughtHediffAddictionTouchAnimal.stages.1.description>求求你让我摸一下吧!</SrThoughtHediffAddictionTouchAnimal.stages.1.description>
+  <!-- EN: Animal Petting Restriction -->
+  <SrThoughtHediffAddictionTouchAnimal.stages.Animal_Petting_Restriction.label>Animal Petting Restriction</SrThoughtHediffAddictionTouchAnimal.stages.Animal_Petting_Restriction.label>
+  <!-- EN: Please, let me pet it! -->
+  <SrThoughtHediffAddictionTouchAnimal.stages.Animal_Petting_Restriction.description>Please, let me pet it!</SrThoughtHediffAddictionTouchAnimal.stages.Animal_Petting_Restriction.description>
 </LanguageData>

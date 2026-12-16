@@ -7,4 +7,6 @@
   <SrHediffAddictionTouchAnimal.description>동물을 오랫동안 쓰다듬으면 중독될 수 있습니다</SrHediffAddictionTouchAnimal.description>
   <!-- EN: withdrawal -->
   <SrHediffAddictionTouchAnimal.stages.withdrawal.label>철수</SrHediffAddictionTouchAnimal.stages.withdrawal.label>
+  <!-- EN: Addictive Animal Petting -->
+  <!-- EN: Prolonged petting of animals can lead to addiction -->
 </LanguageData>

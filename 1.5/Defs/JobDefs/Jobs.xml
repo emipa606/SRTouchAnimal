@@ -4,6 +4,6 @@
   <JobDef>
     <defName>SrJobTouchAnimal</defName>
     <driverClass>SR.ModRimWorldTouchAnimal.JobDriverTouchAnimal</driverClass>
-    <reportString>正在抚摸动物</reportString>
+    <reportString>Petting an animal</reportString>
   </JobDef>
 </Defs>

@@ -7,8 +7,8 @@
     <durationDays>3.0</durationDays>
     <stages>
       <li>
-        <label>摸了动物</label>
-        <description>毛茸茸的动物真可爱!</description>
+        <label>Petted an animal</label>
+        <description>Fuzzy animals are so cute!</description>
         <baseMoodEffect>10</baseMoodEffect>
       </li>
     </stages>

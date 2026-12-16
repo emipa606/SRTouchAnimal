@@ -2,8 +2,8 @@
 <Defs>
   <HediffDef ParentName="AddictionBase">
     <defName>SrHediffAddictionTouchAnimal</defName>
-    <label>抚摸动物成瘾</label>
-    <description>长期抚摸动物导致上瘾</description>
+    <label>Addictive Animal Petting</label>
+    <description>Prolonged petting of animals can lead to addiction</description>
     <hediffClass>SR.ModRimworldTouchAnimal.HediffAddictionTouchAnimal</hediffClass>
     <chemicalNeed>SrNeedTouchAnimal</chemicalNeed>
     <comps>
